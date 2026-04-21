@@ -76,7 +76,7 @@ g++ src/*.cpp -o app
 
 ## 👨‍💻 Author
 
-Mohak Chaudhary
+Shreya Rai
 
 ---
 
